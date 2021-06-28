@@ -22,3 +22,7 @@ If you want to do multiline console comments use this -> `/* text */`
 
 **5. Undefined** (represents the absence of value and lack of value. We use they key word `undefined` to show it. )
 ***
+**6. Symbol**
+***
+
+**7. Object**
