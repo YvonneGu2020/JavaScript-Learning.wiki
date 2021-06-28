@@ -26,3 +26,15 @@ If you want to do multiline console comments use this -> `/* text */`
 ***
 
 **7. Object**
+***
+
+## Arithmetic Operators (Could also use for words)
+1. Add: +
+2. Subtract: -
+3. Multiply: *
+4. Divide: /
+5. Remainder: %
+
+## Properties 
+`console.log('Hello'.length); ` -> This means the length of Hello is 5. 
+We use this for length -> `.length`
