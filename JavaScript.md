@@ -38,3 +38,16 @@ If you want to do multiline console comments use this -> `/* text */`
 ## Properties 
 `console.log('Hello'.length); ` -> This means the length of Hello is 5. 
 We use this for length -> `.length`
+
+## Methods 
+All the `.log()` , `.toUpperCase()`, `.trim()`are methods 
+
+For example: 
+* `console.log ('hello'.toUpperCase());`
+This means to change the original 'hello' to 'Hello'. 
+
+* `console.log(Math.random());`
+This means that the `.random` shows the appendix random number should be in either 0(inclusive) to 1 (exclusive). 
+`Math.floor()` means to take the decimal points to round as a simple number. So the end of the equation of the code will be like this 
+`console.log(Math.floor(Math.random()*50))`
+`console.log(Number.isInteger(2017))`
