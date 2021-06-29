@@ -2,7 +2,7 @@
 * `console.log(a number)`
 This console is a variable functions, such as in python the `print` button. The brackets behinds the log, could be any number. 
 
-* `//adding comments`
+* `adding comments`
 This two dash lined, shows that you could add comments in the javascript of what you written. Similar as python. 
 
 If you want to do multiline console comments use this -> `/* text */`
@@ -51,3 +51,13 @@ This means that the `.random` shows the appendix random number should be in eith
 `Math.floor()` means to take the decimal points to round as a simple number. So the end of the equation of the code will be like this 
 `console.log(Math.floor(Math.random()*50))`
 `console.log(Number.isInteger(2017))`
+## Variable 
+***
+
+`Var` means variable 
+***
+
+`var favoriteFood = 'pizza';
+var numOfSlices = 8;
+console.log(favoriteFood);
+console.log(numOfSlices);`
